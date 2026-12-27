@@ -36,11 +36,17 @@ This repository showcases selected mechanical engineering projects involving CAD
 - **Programming:** Python, C, C++
 - **Post-processing:** OriginPro
 
-## Research Experience
+## Research & Internship Experience
 
-**Research Intern – Indian Institute of Technology Guwahati (July 2026)**  
-Finite element analysis of dual-phase BCC–Octet lattice structures under quasi-static compression using Abaqus/Explicit.
+### 1. Indian Institute of Technology Guwahati
+**Research Intern | July 2026**
+- Conducted FEA of dual-phase BCC–Octet lattice structures under quasi-static compression using Abaqus/Explicit.
+- Performed mesh and strain-rate verification and evaluated mechanical properties.
 
+### 2. Indian Institute of Technology Kharagpur
+**Project Intern | August-September 2026**
+- Contributed to the development of a bio-inspired surveillance ornithopter.
+- Focused on gear-train, gearbox design and integration with the flapping mechanism.
 ## Contact
 
 **Rupam Deb**  
