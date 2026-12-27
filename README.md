@@ -44,7 +44,7 @@ This repository showcases selected mechanical engineering projects involving CAD
 - Performed mesh and strain-rate verification and evaluated mechanical properties.
 
 ### 2. Indian Institute of Technology Kharagpur
-**Project Intern | August-September 2026**
+**Project Intern | July-September 2026**
 - Contributed to the development of a bio-inspired surveillance ornithopter.
 - Focused on gear-train, gearbox design and integration with the flapping mechanism.
 ## Contact
